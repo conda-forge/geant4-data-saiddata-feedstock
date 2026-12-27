@@ -188,5 +188,6 @@ Feedstock Maintainers
 =====================
 
 * [@chrisburr](https://github.com/chrisburr/)
+* [@conda-forge/geant4](https://github.com/orgs/conda-forge/teams/geant4/)
 * [@tkittel](https://github.com/tkittel/)
 
